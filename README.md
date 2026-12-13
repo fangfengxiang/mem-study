@@ -6,8 +6,11 @@
 不公开：综合个人能力画像、私人择校偏好/权重、私人关系、长期学历规划、第三方隐私及未经授权资料。
 
 - [学习站](docs/index.html)
+- [现行分科教学方法论 V4.0](standards/METHODOLOGY.md)
 - [课程与反馈规范](standards/TEACHING.md)
 - [英语筑基第01章](docs/lessons/english/foundation/01.md)
 - [学习目标](docs/learning/PLAN.md)
 
 当前是初始建设，未完成课程不标为已完成。
+
+V3.0统一三遍/44章仅历史草案；现行V4.0按四科独立教研和诊断驱动课程，不宣称已经完成正式课程。
