@@ -1,0 +1,80 @@
+[
+  {
+    "id": "O199",
+    "title": "2027年全国硕士研究生招生考试管理类综合能力考试大纲",
+    "isbn": "9787040684117",
+    "url": "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=6aa19104e119ac97297a58a3",
+    "level": "考纲",
+    "verified": "出版社书目"
+  },
+  {
+    "id": "O204",
+    "title": "全国硕士研究生招生考试英语（二）考试大纲解析（非英语专业）",
+    "isbn": "9787040592641",
+    "url": "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=69c4152fe119ac972930e257",
+    "level": "考纲解析",
+    "verified": "出版社书目；非2028级大纲"
+  },
+  {
+    "id": "M01",
+    "title": "管理类综合能力数学新教材",
+    "isbn": "9787040594980",
+    "url": "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=636d2e2d938b7cc2960ef513",
+    "level": "主教材",
+    "verified": "书目与目录"
+  },
+  {
+    "id": "L01",
+    "title": "管理类综合能力逻辑新教材",
+    "isbn": "9787040594973",
+    "url": "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=690a31ffe119ac97291cdc18",
+    "level": "主教材",
+    "verified": "书目与目录"
+  },
+  {
+    "id": "W01",
+    "title": "管理类综合能力写作新教材",
+    "isbn": "9787040595093",
+    "url": "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=66e649c5e4efbc722ba48424",
+    "level": "主教材",
+    "verified": "书目与目录"
+  },
+  {
+    "id": "E01",
+    "title": "考研英语（二）新教材",
+    "isbn": "9787040594874",
+    "url": "https://xuanshu.hep.com.cn/front/book/findBookDetails?bookId=66e65950e4efbc722ba48426",
+    "level": "主教材",
+    "verified": "书目与目录"
+  },
+  {
+    "id": "M02",
+    "title": "陈剑数学高分指南（2022参考版）",
+    "isbn": "9787111668183",
+    "url": "https://ebooks.cmpbook.com/detail?id=24505",
+    "level": "教辅",
+    "verified": "出版社书目与目录"
+  },
+  {
+    "id": "E02",
+    "title": "田静：句句真研 英语二",
+    "isbn": "9787515924397",
+    "url": "https://item.xhsd.com/items/110000104644090",
+    "level": "教辅",
+    "verified": "新华书店书目"
+  },
+  {
+    "id": "E03",
+    "title": "Cambridge Dictionary",
+    "url": "https://dictionary.cambridge.org/",
+    "level": "开放资源",
+    "verified": "官方站点"
+  },
+  {
+    "id": "E04",
+    "title": "British Council LearnEnglish",
+    "url": "https://learnenglish.britishcouncil.org/free-resources/grammar",
+    "level": "开放资源",
+    "verified": "官方站点"
+  }
+]
