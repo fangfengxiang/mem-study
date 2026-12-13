@@ -1,21 +1,13 @@
 # MEM 研习社
 
-面向199管理类综合能力与204英语二的公开学习工程。考纲与教材定范围，真题定标，真实学习反馈驱动课程演进。
+面向2028级MEM、199管理类综合能力及204英语二的在职备考学习工程。以考试能力为目标、教育科学为依据、四科独立教学、诊断和反馈驱动。
 
-公开：原创课、考纲教材索引、真题合法索引、原始答卷（必要脱敏）、成绩、错题、教师纠偏、个人学习目标与里程碑。保留历史版本与失败记录。
-不公开：综合个人能力画像、私人择校偏好/权重、私人关系、长期学历规划、第三方隐私及未经授权资料。
-
-- [学习站](docs/index.html)
-- [现行分科教学方法论 V4.0](standards/METHODOLOGY.md)
+- [学习站](https://fangfengxiang.github.io/mem-study/)
+- [教学设计与科学依据](standards/METHODOLOGY.md)
+- [分科教材建设方案](standards/CURRICULUM.md)
 - [课程与反馈规范](standards/TEACHING.md)
-- [英语筑基第01章](docs/lessons/english/foundation/01.md)
-- [学习目标](docs/learning/PLAN.md)
+- [备考计划](docs/learning/PLAN.md)
+- [英语历史原始学习记录](docs/lessons/english/foundation/01.md)
+- [独立招生情报站](https://fangfengxiang.github.io/grad-exam/)
 
-当前是初始建设，未完成课程不标为已完成。
-
-V3.0统一三遍/44章仅历史草案；现行V4.0按四科独立教研和诊断驱动课程，不宣称已经完成正式课程。
-
-- [V4.1分科教材设计](standards/CURRICULUM.md)
-- [四科工作台与助记复习](docs/index.html)
-
-现行入口 V4.1，旧44章仅在历史草案页面保留；助记会话自评不等于正式诊断。
+公开教材、合法资源索引、获准公开的原始答卷及反馈、目标和里程碑；不公开综合私人画像、私人择校分析及长期规划。新增本地练习记录不自动上传。保留原答和Git历史，不以旧版文档作为现行教学依赖。尚未完成的课程明确标记。
