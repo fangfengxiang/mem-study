@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-13",
-  "status": "四科初筛与10个教学单元已开放；正式整卷、完整教材待建设",
+  "status": "四科初筛与16个教学单元已开放；正式整卷、完整教材待建设",
   "exam": {
     "year": 2028,
     "codes": [
@@ -472,8 +472,8 @@
       "units": [
         "M03"
       ],
-      "state": "planned",
-      "note": "待建设"
+      "state": "partial",
+      "note": "恒等变形、因式分解和分式定义域已开放；更多代数模型待补"
     },
     {
       "subject": "数学",
@@ -490,8 +490,8 @@
       "units": [
         "M04"
       ],
-      "state": "planned",
-      "note": "待建设"
+      "state": "partial",
+      "note": "一次、二元一次、二次方程及应用基础已开放；进阶题待补"
     },
     {
       "subject": "数学",
@@ -589,8 +589,8 @@
       "units": [
         "L01"
       ],
-      "state": "planned",
-      "note": "待建设"
+      "state": "partial",
+      "note": "量词、集合关系与反例已开放；定义与划分待补"
     },
     {
       "subject": "逻辑",
@@ -629,7 +629,7 @@
         "L05"
       ],
       "state": "partial",
-      "note": "L05因果示范"
+      "note": "L04论证结构及L05因果已开放；其他论证题型待补"
     },
     {
       "subject": "逻辑",
@@ -661,7 +661,7 @@
         "W05"
       ],
       "state": "partial",
-      "note": "W04分析段示范；完整作文诊断不等于授课"
+      "note": "W02论证解构、W04分析段已开放；其他漏洞及完整成文待补"
     },
     {
       "subject": "中文写作",
@@ -690,10 +690,11 @@
       "subject": "英语二",
       "scope": "语法、句法与语篇衔接",
       "units": [
-        "E-G01"
+        "E-G01",
+        "E-G02"
       ],
       "state": "partial",
-      "note": "主干和让步关系示范；其他句法待建设"
+      "note": "主干、让步、词性和句子成分已开放；时态及其他句法待补"
     },
     {
       "subject": "英语二",
@@ -820,6 +821,54 @@
       "title": "阅读A入门：主旨、证据与干扰项",
       "status": "首批教材单元（原创，待学习效果验证）",
       "practice": 4,
+      "retest": 3
+    },
+    {
+      "id": "M03",
+      "subject": "math",
+      "title": "代数式：恒等变形与定义域",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 2
+    },
+    {
+      "id": "M04",
+      "subject": "math",
+      "title": "方程：从数量关系到求解",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 2
+    },
+    {
+      "id": "L01",
+      "subject": "logic",
+      "title": "概念、量词与集合关系",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 2
+    },
+    {
+      "id": "L04",
+      "subject": "logic",
+      "title": "论证结构：结论、证据与隐含前提",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 2
+    },
+    {
+      "id": "W02",
+      "subject": "writing",
+      "title": "论证解构：从材料到分析段",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 1,
+      "retest": 1
+    },
+    {
+      "id": "E-G02",
+      "subject": "english",
+      "title": "词性与句子成分：定位真正主干",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 5,
       "retest": 3
     }
   ]
