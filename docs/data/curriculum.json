@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-13",
-  "status": "教学设计已确认；正式教材及诊断待完成",
+  "status": "四科初筛与10个教学单元已开放；正式整卷、完整教材待建设",
   "exam": {
     "year": 2028,
     "codes": [
@@ -20,20 +20,20 @@
       "principle": "诊断先行；会且快则跳过讲授，会但慢则比较解法，不会则补原理。完整例题逐步撤除提示，同类练习后交错练习，正确优先再提速。条件充分性贯穿各考点。",
       "units": [
         "数学诊断",
-        "数与运算：整数、整除、余数、分数、小数",
+        "数与运算：整数、整除、奇偶、质合、公约倍数、余数、分数、小数、数轴与绝对值",
         "比例与百分数：比例、变化率",
         "代数式：整式、分式、因式分解",
         "方程：一元方程、方程组及应用",
-        "不等式：性质、解集、最值",
-        "函数：关系、图像、性质",
+        "不等式：性质、均值不等式、一次/二次、绝对值、分式不等式",
+        "函数：集合、二次、幂、指数、对数函数与图像",
         "数列：等差、等比与求和",
         "应用题建模：行程、工程、浓度、利润、集合",
-        "平面几何：三角形、四边形、圆、面积",
-        "立体几何：表面积、体积",
-        "解析几何：直线、圆、坐标、距离",
+        "平面几何：三角形、四边形、圆、扇形",
+        "立体几何：长方体、柱、锥、球的表面积与体积",
+        "解析几何：坐标、直线与圆、点距与点线距",
         "排列组合：分类、分步、排列、组合",
-        "概率：古典概率与事件关系",
-        "数据分析：平均数、方差、图表",
+        "概率：事件运算、加乘公式、古典与伯努利概型",
+        "数据分析：平均值、方差、标准差、直方图、饼图、数表",
         "条件充分性：独立、联合判断与反例",
         "综合解题：跨考点与选法",
         "考场策略：计算优化、选项利用、取舍"
@@ -436,6 +436,391 @@
       "prompt": "Although the cost is high, the project remains viable. 主句是什么？",
       "answer": "the project remains viable；Although 引导让步状语从句。",
       "source": "原创"
+    }
+  ],
+  "coverage": [
+    {
+      "subject": "数学",
+      "scope": "算术：整数、奇偶、质合、整除、公约倍数",
+      "units": [
+        "M01"
+      ],
+      "state": "partial",
+      "note": "整数单元已开放；分数、小数、数轴、绝对值另列"
+    },
+    {
+      "subject": "数学",
+      "scope": "分数、小数、数轴与绝对值",
+      "units": [
+        "M01"
+      ],
+      "state": "planned",
+      "note": "待补独立单元"
+    },
+    {
+      "subject": "数学",
+      "scope": "比、比例、百分数",
+      "units": [
+        "M02"
+      ],
+      "state": "partial",
+      "note": "连续变化率示范，其他比例模型待补"
+    },
+    {
+      "subject": "数学",
+      "scope": "整式、因式分解、分式",
+      "units": [
+        "M03"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "集合、二次函数、幂/指数/对数函数",
+      "units": [
+        "M06"
+      ],
+      "state": "planned",
+      "note": "明确子项，待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "一次/二次方程、二元一次方程组",
+      "units": [
+        "M04"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "均值不等式；一次、二次、绝对值、分式不等式",
+      "units": [
+        "M05"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "等差与等比数列",
+      "units": [
+        "M07"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "应用建模",
+      "units": [
+        "M08"
+      ],
+      "state": "planned",
+      "note": "教学组织，非独立考纲条目"
+    },
+    {
+      "subject": "数学",
+      "scope": "三角形、四边形、圆与扇形",
+      "units": [
+        "M09"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "长方体、柱、锥、球",
+      "units": [
+        "M10"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "坐标、直线与圆、点距及点线距",
+      "units": [
+        "M11"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "加乘原理、排列与组合",
+      "units": [
+        "M12"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "均值、方差标准差、直方图/饼图/数表",
+      "units": [
+        "M14"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "事件运算、加乘公式、古典及伯努利概型",
+      "units": [
+        "M13"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "数学",
+      "scope": "条件充分性判断（题型）",
+      "units": [
+        "M15"
+      ],
+      "state": "open",
+      "note": "已有独立训练；贯穿各考点，不能代替知识训练"
+    },
+    {
+      "subject": "逻辑",
+      "scope": "概念种类、关系、定义与划分；判断种类及关系",
+      "units": [
+        "L01"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "逻辑",
+      "scope": "命题条件关系、演绎推理",
+      "units": [
+        "L02",
+        "L03"
+      ],
+      "state": "partial",
+      "note": "L02已开放；其他演绎待补"
+    },
+    {
+      "subject": "逻辑",
+      "scope": "归纳、类比",
+      "units": [
+        "L06"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "逻辑",
+      "scope": "综合推理",
+      "units": [
+        "L11",
+        "L12"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "逻辑",
+      "scope": "论证结构与因果",
+      "units": [
+        "L04",
+        "L05"
+      ],
+      "state": "partial",
+      "note": "L05因果示范"
+    },
+    {
+      "subject": "逻辑",
+      "scope": "假设、加强、削弱、解释、评价",
+      "units": [
+        "L07",
+        "L08",
+        "L09"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "逻辑",
+      "scope": "概念混淆、转移论题、矛盾、模棱两可、不当类比、以偏概全",
+      "units": [
+        "L10"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "中文写作",
+      "scope": "论证有效性分析：缺陷识别、分析及全文",
+      "units": [
+        "W02",
+        "W03",
+        "W04",
+        "W05"
+      ],
+      "state": "partial",
+      "note": "W04分析段示范；完整作文诊断不等于授课"
+    },
+    {
+      "subject": "中文写作",
+      "scope": "论说文：立意、论证、结构与全文",
+      "units": [
+        "W06",
+        "W07",
+        "W08",
+        "W09",
+        "W10",
+        "W12"
+      ],
+      "state": "partial",
+      "note": "W06已开放；其他待补"
+    },
+    {
+      "subject": "英语二",
+      "scope": "词汇、搭配、词族与语用",
+      "units": [
+        "E-V01"
+      ],
+      "state": "partial",
+      "note": "高频错词单元；完整词汇覆盖待建设"
+    },
+    {
+      "subject": "英语二",
+      "scope": "语法、句法与语篇衔接",
+      "units": [
+        "E-G01"
+      ],
+      "state": "partial",
+      "note": "主干和让步关系示范；其他句法待建设"
+    },
+    {
+      "subject": "英语二",
+      "scope": "完形：语境与语言知识综合运用",
+      "units": [
+        "E-C"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "英语二",
+      "scope": "阅读A：主旨、细节、推断、态度、词义",
+      "units": [
+        "E-R01"
+      ],
+      "state": "partial",
+      "note": "入门短文，非正式400词篇章难度"
+    },
+    {
+      "subject": "英语二",
+      "scope": "阅读B：信息匹配与标题匹配",
+      "units": [
+        "E-R"
+      ],
+      "state": "planned",
+      "note": "待建设"
+    },
+    {
+      "subject": "英语二",
+      "scope": "英译汉约150词",
+      "units": [
+        "E-T"
+      ],
+      "state": "planned",
+      "note": "短句已练；完整段落课程待建"
+    },
+    {
+      "subject": "英语二",
+      "scope": "应用文约100词，短文约150词",
+      "units": [
+        "E-W"
+      ],
+      "state": "planned",
+      "note": "应用文初筛已有；正式教材待建"
+    }
+  ],
+  "publishedUnits": [
+    {
+      "id": "M02",
+      "subject": "math",
+      "title": "连续变化率：先识别基数，再计算",
+      "status": "示范单元（原创，待学习效果验证）",
+      "practice": 3,
+      "retest": 2
+    },
+    {
+      "id": "L05",
+      "subject": "logic",
+      "title": "因果论证：用替代解释检验结论",
+      "status": "示范单元（原创，待学习效果验证）",
+      "practice": 3,
+      "retest": 2
+    },
+    {
+      "id": "W04",
+      "subject": "writing",
+      "title": "论证有效性分析：从标签走向解释",
+      "status": "示范单元（原创，待学习效果验证）",
+      "practice": 1,
+      "retest": 1
+    },
+    {
+      "id": "E-G01",
+      "subject": "english",
+      "title": "句子主干、语境词汇与让步关系",
+      "status": "示范单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 3
+    },
+    {
+      "id": "M01",
+      "subject": "math",
+      "title": "数与运算：整数、整除和余数",
+      "status": "首批教材单元（原创，待学习效果验证）",
+      "practice": 5,
+      "retest": 3
+    },
+    {
+      "id": "M15",
+      "subject": "math",
+      "title": "条件充分性：从找答案到检验确定性",
+      "status": "首批教材单元（原创，待学习效果验证）",
+      "practice": 5,
+      "retest": 3
+    },
+    {
+      "id": "L02",
+      "subject": "logic",
+      "title": "命题逻辑：充分条件、必要条件与逆否",
+      "status": "首批教材单元（原创，待学习效果验证）",
+      "practice": 5,
+      "retest": 3
+    },
+    {
+      "id": "W06",
+      "subject": "writing",
+      "title": "论说文审题与立意：从材料矛盾提炼论点",
+      "status": "首批教材单元（原创，待学习效果验证）",
+      "practice": 1,
+      "retest": 1
+    },
+    {
+      "id": "E-V01",
+      "subject": "english",
+      "title": "高频词义、词族与语境提取",
+      "status": "首批教材单元（原创，待学习效果验证）",
+      "practice": 6,
+      "retest": 4
+    },
+    {
+      "id": "E-R01",
+      "subject": "english",
+      "title": "阅读A入门：主旨、证据与干扰项",
+      "status": "首批教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 3
     }
   ]
 }

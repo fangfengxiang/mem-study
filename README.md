@@ -4,6 +4,7 @@
 
 - [学习站](https://fangfengxiang.github.io/mem-study/)
 - [四科初筛与示范课](https://fangfengxiang.github.io/mem-study/learn.html)
+- [考纲覆盖与教材建设台账](standards/COVERAGE.md)
 - [初筛及示范课程说明](docs/learning/START.md)
 - [教学设计与科学依据](standards/METHODOLOGY.md)
 - [分科教材建设方案](standards/CURRICULUM.md)
