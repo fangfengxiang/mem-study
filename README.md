@@ -3,6 +3,8 @@
 面向2028级MEM、199管理类综合能力及204英语二的在职备考学习工程。以考试能力为目标、教育科学为依据、四科独立教学、诊断和反馈驱动。
 
 - [学习站](https://fangfengxiang.github.io/mem-study/)
+- [四科初筛与示范课](https://fangfengxiang.github.io/mem-study/learn.html)
+- [初筛及示范课程说明](docs/learning/START.md)
 - [教学设计与科学依据](standards/METHODOLOGY.md)
 - [分科教材建设方案](standards/CURRICULUM.md)
 - [课程与反馈规范](standards/TEACHING.md)
