@@ -1,6 +1,6 @@
 {
   "asOf": "2026-12-13",
-  "status": "四科初筛与16个教学单元已开放；正式整卷、完整教材待建设",
+  "status": "四科初筛与26个教学单元已开放；正式整卷、完整教材待建设",
   "exam": {
     "year": 2028,
     "codes": [
@@ -481,8 +481,8 @@
       "units": [
         "M06"
       ],
-      "state": "planned",
-      "note": "明确子项，待建设"
+      "state": "partial",
+      "note": "定义域、二次函数及基础指数对数已开放；图像变换、复杂函数待补"
     },
     {
       "subject": "数学",
@@ -499,8 +499,8 @@
       "units": [
         "M05"
       ],
-      "state": "planned",
-      "note": "待建设"
+      "state": "partial",
+      "note": "一次、二次、绝对值、分式与均值不等式基础已开放；复杂分类讨论待补"
     },
     {
       "subject": "数学",
@@ -508,8 +508,8 @@
       "units": [
         "M07"
       ],
-      "state": "planned",
-      "note": "待建设"
+      "state": "partial",
+      "note": "等差、等比通项和求和已开放；综合应用待补"
     },
     {
       "subject": "数学",
@@ -600,7 +600,7 @@
         "L03"
       ],
       "state": "partial",
-      "note": "L02已开放；其他演绎待补"
+      "note": "命题、联言选言、逆否与规则组合已开放；更多演绎综合待补"
     },
     {
       "subject": "逻辑",
@@ -608,8 +608,8 @@
       "units": [
         "L06"
       ],
-      "state": "planned",
-      "note": "待建设"
+      "state": "partial",
+      "note": "归纳样本与类比边界已开放；复杂论证待补"
     },
     {
       "subject": "逻辑",
@@ -639,8 +639,8 @@
         "L08",
         "L09"
       ],
-      "state": "planned",
-      "note": "待建设"
+      "state": "partial",
+      "note": "加强与削弱已开放；假设、解释、评价待补"
     },
     {
       "subject": "逻辑",
@@ -661,7 +661,7 @@
         "W05"
       ],
       "state": "partial",
-      "note": "W02论证解构、W04分析段已开放；其他漏洞及完整成文待补"
+      "note": "W02/W03/W04/W05已开放，含完整作文及复测；更多漏洞和评分校准待补"
     },
     {
       "subject": "中文写作",
@@ -691,10 +691,11 @@
       "scope": "语法、句法与语篇衔接",
       "units": [
         "E-G01",
-        "E-G02"
+        "E-G02",
+        "E-G03"
       ],
       "state": "partial",
-      "note": "主干、让步、词性和句子成分已开放；时态及其他句法待补"
+      "note": "主干、词性、让步、基础时态语态已开放；其他从句与复杂句法待补"
     },
     {
       "subject": "英语二",
@@ -709,10 +710,11 @@
       "subject": "英语二",
       "scope": "阅读A：主旨、细节、推断、态度、词义",
       "units": [
-        "E-R01"
+        "E-R01",
+        "E-R02"
       ],
       "state": "partial",
-      "note": "入门短文，非正式400词篇章难度"
+      "note": "已开放两级原创短文阅读；正式考试长篇和全题型待补"
     },
     {
       "subject": "英语二",
@@ -870,6 +872,86 @@
       "status": "基础教材单元（原创，待学习效果验证）",
       "practice": 5,
       "retest": 3
+    },
+    {
+      "id": "M05",
+      "subject": "math",
+      "title": "不等式：方向、区间与最值",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 5,
+      "retest": 3
+    },
+    {
+      "id": "M06",
+      "subject": "math",
+      "title": "函数：对应关系、二次函数与单调性",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 3
+    },
+    {
+      "id": "M07",
+      "subject": "math",
+      "title": "数列：等差、等比与总量模型",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 3
+    },
+    {
+      "id": "L03",
+      "subject": "logic",
+      "title": "演绎推理：联言、选言与规则组合",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 3
+    },
+    {
+      "id": "L06",
+      "subject": "logic",
+      "title": "归纳与类比：样本、代表性和适用边界",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 2
+    },
+    {
+      "id": "L08",
+      "subject": "logic",
+      "title": "加强与削弱：比较证据对结论的作用",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 4,
+      "retest": 2
+    },
+    {
+      "id": "W03",
+      "subject": "writing",
+      "title": "常见论证漏洞：因果、样本、概念与类比",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 1,
+      "retest": 1
+    },
+    {
+      "id": "W05",
+      "subject": "writing",
+      "title": "论证有效性分析：完整成文",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 1,
+      "retest": 1
+    },
+    {
+      "id": "E-G03",
+      "subject": "english",
+      "title": "时态与语态：时间、状态与主被动",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 5,
+      "retest": 4
+    },
+    {
+      "id": "E-R02",
+      "subject": "english",
+      "title": "阅读A：从段落关系到证据链",
+      "status": "基础教材单元（原创，待学习效果验证）",
+      "practice": 5,
+      "retest": 4
     }
   ]
 }
